@@ -9,6 +9,8 @@ export type NavbarStyleConfig = {
   mobileToggle: string;
   mobileMenu: string;
   mobileLink: string;
+  actionSecondary: string;
+  actionPrimary: string;
 };
 
 export const defaultStyle: NavbarStyleConfig = {
@@ -22,4 +24,6 @@ export const defaultStyle: NavbarStyleConfig = {
   mobileToggle: "flex h-9 w-9 items-center justify-center rounded-md text-foreground md:hidden",
   mobileMenu: "flex flex-col gap-1 border-t border-border bg-card px-6 py-3 md:hidden",
   mobileLink: "rounded-md px-2 py-2 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+  actionSecondary: "text-sm text-muted-foreground transition-colors hover:text-foreground",
+  actionPrimary: "rounded-md bg-primary px-3.5 py-1.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90",
 };

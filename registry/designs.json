@@ -3258,9 +3258,6 @@
         "label": "Custom links",
         "code": "<UINavbar links={[{ label: \"Features\" }, { label: \"Pricing\" }]} />"
       }
-    ],
-    "stylesOnly": [
-      "default"
     ]
   },
   "hero-section": {
@@ -3331,9 +3328,6 @@
         "label": "Left-aligned, no background",
         "code": "<UIHeroSection align=\"left\" background=\"none\" />"
       }
-    ],
-    "stylesOnly": [
-      "default"
     ]
   },
   "pricing-card": {
@@ -3406,9 +3400,6 @@
         "label": "Featured",
         "code": "<UIPricingCard featured name=\"Team\" price=\"$49\" />"
       }
-    ],
-    "stylesOnly": [
-      "default"
     ]
   }
 }

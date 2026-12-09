@@ -34,10 +34,8 @@ export function UINavbar({
   ],
   actions = (
     <>
-      <button className="text-sm text-muted-foreground transition-colors hover:text-foreground">Sign in</button>
-      <button className="rounded-md bg-primary px-3.5 py-1.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90">
-        Get started
-      </button>
+      <button className={styleConfig.actionSecondary}>Sign in</button>
+      <button className={styleConfig.actionPrimary}>Get started</button>
     </>
   ),
   className,
