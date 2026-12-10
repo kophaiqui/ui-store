@@ -10,6 +10,14 @@ export const metadata: Metadata = {
 
 const SITES = [
   {
+    slug: "cadence",
+    name: "Cadence",
+    tagline: "Async standups for teams",
+    description: "A landing page that wears whichever world you pick in the header.",
+    style: "Any world",
+    available: true,
+  },
+  {
     slug: "ecommerce",
     name: "Ember Audio",
     tagline: "Premium audio store",
@@ -52,6 +60,10 @@ export default function DemoPage() {
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 {site.slug === "ecommerce" ? (
                   <ProductImage product={PRODUCTS[0]} className="h-full w-full transition-transform duration-300 group-hover:scale-105" />
+                ) : site.slug === "cadence" ? (
+                  <div className="flex h-full w-full items-center justify-center bg-brand/10 font-display text-3xl font-bold tracking-tight text-brand-text">
+                    Cadence
+                  </div>
                 ) : (
                   <div className="flex h-full w-full items-center justify-center bg-muted/40 text-xs text-muted-foreground">
                     Coming soon

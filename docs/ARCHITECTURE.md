@@ -35,7 +35,7 @@ registry/
 components/
   layout/               Sidebar, Header, SectionLayout, TableOfContents
   shared/               DesignCardPreview, DesignViewer, ComponentPanel,
-                        PropExplorer, StyleComponentCard, ...
+                        DesignViewer, PropExplorer, StyleComponentCard, ...
 
 app/
   components/

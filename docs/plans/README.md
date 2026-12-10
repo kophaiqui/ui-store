@@ -28,6 +28,7 @@ If a feature is not clear enough to write a plan for, it is not clear enough to 
 | 08 | [Demo: E-commerce](./08-demo-ecommerce.md) | done | New initiative, not yet slotted |
 | 09 | [Demo: Travel Booking](./09-demo-travel.md) | draft | New initiative, not yet slotted |
 | 10 | [Demo: Social Feed](./10-demo-social.md) | draft | New initiative, not yet slotted |
+| 11 | [World Switcher](./11-world-switcher.md) | in progress | Pulls plan 00's full-site switcher forward, not yet slotted |
 
 ## Feature inventory
 

@@ -156,5 +156,5 @@ A visitor can pick any available style and leave with a ZIP containing component
 ## Later
 
 - User-created worlds: Theme Configurator output saved/shared as a custom world
-- World switcher that re-themes the **entire** showcase site live (the one-page demo ships earlier, see surfaces)
+- ~~World switcher that re-themes the **entire** showcase site live~~ - moved to [plan 11](./11-world-switcher.md) on 2026-12-10, after a prototype showed the token layer is small
 - Per-world exclusive components (a Terminal-only ASCII table, a Pixel-only health bar)

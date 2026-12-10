@@ -23,7 +23,7 @@ const browser = await chromium.launch();
 for (const mode of ["light", "dark"]) {
   const page = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
   await page.emulateMedia({ colorScheme: mode });
-  await page.goto(`http://localhost:3000/style/${style}`, { waitUntil: "networkidle" });
+  await page.goto(`${process.env.BASE ?? "http://localhost:3000"}/style/${style}`, { waitUntil: "networkidle" });
   await page.evaluate((m) => localStorage.setItem("theme", m), mode);
   await page.reload({ waitUntil: "networkidle" });
   for (const cat of categories) {
