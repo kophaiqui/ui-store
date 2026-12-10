@@ -3,352 +3,798 @@
     "name": "Inter",
     "family": "Inter",
     "category": "sans-serif",
-    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Rasmus Andersson",
     "description": "Designed for computer screens with a tall x-height and letterforms optimized for readability at small sizes.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Inter" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Inter"
+    }
   },
   "geist": {
     "name": "Geist",
     "family": "Geist",
     "category": "sans-serif",
-    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Vercel",
     "description": "A new font family created by Vercel, inspired by the Swiss International Style.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Geist" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Geist"
+    }
   },
   "geist-mono": {
     "name": "Geist Mono",
     "family": "Geist Mono",
     "category": "monospace",
-    "weights": [300, 400, 500, 600, 700],
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Vercel",
     "description": "A monospace companion to Geist, designed for code and technical contexts.",
     "preview": "const hello = () => 'world';",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Geist+Mono" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Geist+Mono"
+    }
   },
   "merriweather": {
     "name": "Merriweather",
     "family": "Merriweather",
     "category": "serif",
-    "weights": [300, 400, 700, 900],
+    "weights": [
+      300,
+      400,
+      700,
+      900
+    ],
     "license": "OFL",
     "designer": "Sorkin Type",
     "description": "Crafted for optimal screen readability with large x-heights, slightly condensed letterforms, and sturdy serifs.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Merriweather" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Merriweather"
+    }
   },
   "lora": {
     "name": "Lora",
     "family": "Lora",
     "category": "serif",
-    "weights": [400, 500, 600, 700],
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Cyreal",
     "description": "A well-balanced contemporary serif with moderate contrast. Brushed curves give it a literary quality suited for long-form reading.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Lora" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Lora"
+    }
   },
   "playfair-display": {
     "name": "Playfair Display",
     "family": "Playfair Display",
     "category": "serif",
-    "weights": [400, 500, 600, 700, 800, 900],
+    "weights": [
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Claus Eggers Sorensen",
     "description": "An elegant transitional serif inspired by 18th-century typography. High contrast letterforms for editorial headlines.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Playfair+Display" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Playfair+Display"
+    }
   },
   "libre-baskerville": {
     "name": "Libre Baskerville",
     "family": "Libre Baskerville",
     "category": "serif",
-    "weights": [400, 700],
+    "weights": [
+      400,
+      700
+    ],
     "license": "OFL",
     "designer": "Impallari Type",
     "description": "Based on the 1941 American Type Founders Baskerville, optimized for body text with wide spacing.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Libre+Baskerville" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Libre+Baskerville"
+    }
   },
   "cormorant-garamond": {
     "name": "Cormorant Garamond",
     "family": "Cormorant Garamond",
     "category": "serif",
-    "weights": [300, 400, 500, 600, 700],
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Christian Thalmann",
     "description": "A free display type family based on the Garamond tradition. Excels in high-end editorial and luxury branding contexts.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Cormorant+Garamond" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Cormorant+Garamond"
+    }
   },
   "roboto": {
     "name": "Roboto",
     "family": "Roboto",
     "category": "sans-serif",
-    "weights": [100, 300, 400, 500, 700, 900],
+    "weights": [
+      100,
+      300,
+      400,
+      500,
+      700,
+      900
+    ],
     "license": "Apache 2.0",
     "designer": "Christian Robertson",
     "description": "Google's signature typeface. Dual-nature design with mechanical skeleton and geometric forms alongside friendly open curves.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Roboto" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Roboto"
+    }
   },
   "open-sans": {
     "name": "Open Sans",
     "family": "Open Sans",
     "category": "sans-serif",
-    "weights": [300, 400, 500, 600, 700, 800],
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
     "license": "Apache 2.0",
     "designer": "Steve Matteson",
     "description": "A humanist sans serif with open forms and neutral appearance. Optimized for legibility across print, web, and mobile interfaces.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Open+Sans" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Open+Sans"
+    }
   },
   "source-sans-3": {
     "name": "Source Sans 3",
     "family": "Source Sans 3",
     "category": "sans-serif",
-    "weights": [200, 300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Paul D. Hunt",
     "description": "Adobe's first open-source typeface. A clean, versatile sans designed for both UI and long-form reading.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Source+Sans+3" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Source+Sans+3"
+    }
   },
   "work-sans": {
     "name": "Work Sans",
     "family": "Work Sans",
     "category": "sans-serif",
-    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Wei Huang",
     "description": "Based loosely on early Grotesques. Optimized for screen use, particularly at medium sizes for interfaces.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Work+Sans" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Work+Sans"
+    }
   },
   "manrope": {
     "name": "Manrope",
     "family": "Manrope",
     "category": "sans-serif",
-    "weights": [200, 300, 400, 500, 600, 700, 800],
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
     "license": "OFL",
     "designer": "Mikhail Sharanda",
     "description": "A modern geometric grotesque with subtle optical corrections. Popular in tech and SaaS products.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Manrope" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Manrope"
+    }
   },
   "nunito": {
     "name": "Nunito",
     "family": "Nunito",
     "category": "sans-serif",
-    "weights": [200, 300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Vernon Adams",
     "description": "A well-balanced rounded terminal sans-serif with very large x-height. Perfect for friendly, approachable interfaces.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Nunito" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Nunito"
+    }
   },
   "rubik": {
     "name": "Rubik",
     "family": "Rubik",
     "category": "sans-serif",
-    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Hubert and Fischer",
     "description": "A sans serif font with slightly rounded corners, designed as part of the Chrome Cube Lab project.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Rubik" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Rubik"
+    }
   },
   "dm-sans": {
     "name": "DM Sans",
     "family": "DM Sans",
     "category": "sans-serif",
-    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Colophon Foundry",
     "description": "A low-contrast geometric sans-serif designed for use at small sizes. Clean, modern, and highly legible.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/DM+Sans" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/DM+Sans"
+    }
   },
   "poppins": {
     "name": "Poppins",
     "family": "Poppins",
     "category": "sans-serif",
-    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
     "license": "OFL",
     "designer": "Indian Type Foundry",
     "description": "A geometric sans-serif with monolinear letterforms. Each letterform is nearly monolinear with optical corrections applied.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Poppins" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Poppins"
+    }
   },
   "bebas-neue": {
     "name": "Bebas Neue",
     "family": "Bebas Neue",
     "category": "display",
-    "weights": [400],
+    "weights": [
+      400
+    ],
     "license": "OFL",
     "designer": "Ryoichi Tsunekawa",
     "description": "A sans-serif display font widely used in headlines and call-to-action contexts. Tall, narrow, and commanding.",
     "preview": "THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Bebas+Neue" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Bebas+Neue"
+    }
   },
   "oswald": {
     "name": "Oswald",
     "family": "Oswald",
     "category": "display",
-    "weights": [200, 300, 400, 500, 600, 700],
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Vernon Adams",
     "description": "A reworking of gothic typeface style historically called Alternate Gothic. Condensed letterforms for impactful headlines.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Oswald" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Oswald"
+    }
   },
   "archivo-black": {
     "name": "Archivo Black",
     "family": "Archivo Black",
     "category": "display",
-    "weights": [400],
+    "weights": [
+      400
+    ],
     "license": "OFL",
     "designer": "Omnibus-Type",
     "description": "A grotesque sans-serif display typeface optimized for headlines. Maximum visual impact and presence.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Archivo+Black" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Archivo+Black"
+    }
   },
   "anton": {
     "name": "Anton",
     "family": "Anton",
     "category": "display",
-    "weights": [400],
+    "weights": [
+      400
+    ],
     "license": "OFL",
     "designer": "Vernon Adams",
     "description": "A reworking of traditional advertising sans-serifs. Strong and condensed for headlines that demand attention.",
     "preview": "THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Anton" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Anton"
+    }
   },
   "bungee": {
     "name": "Bungee",
     "family": "Bungee",
     "category": "display",
-    "weights": [400],
+    "weights": [
+      400
+    ],
     "license": "OFL",
     "designer": "David Jonathan Ross",
     "description": "Inspired by urban sign-painting traditions. Bold and impactful with strong vertical rhythm for display use.",
     "preview": "THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Bungee" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Bungee"
+    }
   },
   "jetbrains-mono": {
     "name": "JetBrains Mono",
     "family": "JetBrains Mono",
     "category": "monospace",
-    "weights": [100, 200, 300, 400, 500, 600, 700, 800],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
     "license": "OFL",
     "designer": "JetBrains",
     "description": "Designed specifically for developers with increased height for a better reading experience and distinctive letterforms for code.",
     "preview": "const hello = () => 'world';",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/JetBrains+Mono" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/JetBrains+Mono"
+    }
   },
   "fira-code": {
     "name": "Fira Code",
     "family": "Fira Code",
     "category": "monospace",
-    "weights": [300, 400, 500, 600, 700],
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Nikita Prokopov",
     "description": "A monospace font with programming ligatures. Common code sequences render as single glyphs for better readability.",
     "preview": "const hello = () => 'world';",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Fira+Code" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Fira+Code"
+    }
   },
   "ibm-plex-mono": {
     "name": "IBM Plex Mono",
     "family": "IBM Plex Mono",
     "category": "monospace",
-    "weights": [100, 200, 300, 400, 500, 600, 700],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "IBM Corp",
     "description": "IBM's corporate monospace typeface. Clear, open, and neutral with a humanist character for technical contexts.",
     "preview": "const hello = () => 'world';",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/IBM+Plex+Mono" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/IBM+Plex+Mono"
+    }
   },
   "space-mono": {
     "name": "Space Mono",
     "family": "Space Mono",
     "category": "monospace",
-    "weights": [400, 700],
+    "weights": [
+      400,
+      700
+    ],
     "license": "OFL",
     "designer": "Colophon Foundry",
     "description": "A fixed-width type family built for editorial use in headlines and display. Distinct retro-digital aesthetic.",
     "preview": "const hello = () => 'world';",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Space+Mono" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Space+Mono"
+    }
   },
   "roboto-mono": {
     "name": "Roboto Mono",
     "family": "Roboto Mono",
     "category": "monospace",
-    "weights": [100, 200, 300, 400, 500, 600, 700],
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "Apache 2.0",
     "designer": "Christian Robertson",
     "description": "A monospace addition to the Roboto type family. Designed for technical contexts and code display.",
     "preview": "const hello = () => 'world';",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Roboto+Mono" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Roboto+Mono"
+    }
   },
   "caveat": {
     "name": "Caveat",
     "family": "Caveat",
     "category": "handwriting",
-    "weights": [400, 500, 600, 700],
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Pablo Impallari",
     "description": "A casual handwriting typeface with an informal, spontaneous feel. Great for annotations and personal touch elements.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Caveat" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Caveat"
+    }
   },
   "pacifico": {
     "name": "Pacifico",
     "family": "Pacifico",
     "category": "handwriting",
-    "weights": [400],
+    "weights": [
+      400
+    ],
     "license": "OFL",
     "designer": "Vernon Adams",
     "description": "An original brushscript inspired by 1950s American surf culture. Casual, friendly, and full of character.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Pacifico" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Pacifico"
+    }
   },
   "kalam": {
     "name": "Kalam",
     "family": "Kalam",
     "category": "handwriting",
-    "weights": [300, 400, 700],
+    "weights": [
+      300,
+      400,
+      700
+    ],
     "license": "OFL",
     "designer": "Jonny Pinhorn",
     "description": "An informal handwriting typeface conveys a genuine handmade quality with warmth and personality.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Kalam" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Kalam"
+    }
   },
   "dancing-script": {
     "name": "Dancing Script",
     "family": "Dancing Script",
     "category": "handwriting",
-    "weights": [400, 500, 600, 700],
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
     "license": "OFL",
     "designer": "Impallari Type",
     "description": "A lively casual script with bouncing letters and varying connecting strokes. Evokes natural, spontaneous handwriting.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Dancing+Script" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Dancing+Script"
+    }
   },
   "satisfy": {
     "name": "Satisfy",
     "family": "Satisfy",
     "category": "handwriting",
-    "weights": [400],
+    "weights": [
+      400
+    ],
     "license": "OFL",
     "designer": "Impallari Type",
     "description": "A script typeface with swashes and calligraphic details. Elegant and fluid for logos and decorative contexts.",
     "preview": "The quick brown fox jumps over the lazy dog",
-    "source": { "provider": "google", "url": "https://fonts.google.com/specimen/Satisfy" }
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Satisfy"
+    }
+  },
+  "plus-jakarta-sans": {
+    "name": "Plus Jakarta Sans",
+    "family": "Plus Jakarta Sans",
+    "category": "sans-serif",
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "license": "OFL",
+    "designer": "Tokotype",
+    "description": "A modern geometric sans with soft curves, tuned for clean product interfaces.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Plus+Jakarta+Sans"
+    }
+  },
+  "ibm-plex-sans": {
+    "name": "IBM Plex Sans",
+    "family": "IBM Plex Sans",
+    "category": "sans-serif",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "license": "OFL",
+    "designer": "Mike Abbink, Bold Monday",
+    "description": "A neutral, engineered grotesque with a calm, editorial voice at light weights.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/IBM+Plex+Sans"
+    }
+  },
+  "archivo": {
+    "name": "Archivo",
+    "family": "Archivo",
+    "category": "sans-serif",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "license": "OFL",
+    "designer": "Omnibus-Type",
+    "description": "A grotesque with a wide weight range, loud in bold and plain in regular.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Archivo"
+    }
+  },
+  "outfit": {
+    "name": "Outfit",
+    "family": "Outfit",
+    "category": "sans-serif",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "license": "OFL",
+    "designer": "Rodrigo Fuenzalida",
+    "description": "A geometric sans with round forms and friendly proportions, strong at heavy weights.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Outfit"
+    }
+  },
+  "fraunces": {
+    "name": "Fraunces",
+    "family": "Fraunces",
+    "category": "serif",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "license": "OFL",
+    "designer": "Undercase Type",
+    "description": "A soft-serif with wonky, old-style character. Warm and a little nostalgic.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Fraunces"
+    }
+  },
+  "sora": {
+    "name": "Sora",
+    "family": "Sora",
+    "category": "sans-serif",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "license": "OFL",
+    "designer": "Jonathan Barnbrook, Julián Moncada",
+    "description": "A wide, techy geometric sans with clear numerals and a futuristic tone.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Sora"
+    }
+  },
+  "press-start-2p": {
+    "name": "Press Start 2P",
+    "family": "Press Start 2P",
+    "category": "display",
+    "weights": [
+      400
+    ],
+    "license": "OFL",
+    "designer": "CodeMan38",
+    "description": "A pixel typeface based on 1980s arcade fonts. Best for short headings only.",
+    "preview": "The quick brown fox jumps over the lazy dog",
+    "source": {
+      "provider": "google",
+      "url": "https://fonts.google.com/specimen/Press+Start+2P"
+    }
   }
 }

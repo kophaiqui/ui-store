@@ -11,6 +11,16 @@
   --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-sans);
+  --font-display: var(--world-display-font);
+  --color-brand: var(--brand);
+  --color-brand-text: var(--brand-text);
+  --color-brand-2: var(--brand-2);
+  --color-brand-2-text: var(--brand-2-text);
+  --color-brand-3: var(--brand-3);
+  --color-brand-3-text: var(--brand-3-text);
+  --color-brand-fg: var(--brand-fg);
+  --shadow-card: var(--world-card-shadow);
+  --shadow-btn: var(--world-btn-shadow);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -50,6 +60,23 @@
 }
 
 :root {
+  /* Site font. The next/font variable is --font-space-grotesk so a world can override --font-sans. */
+  --font-sans: var(--font-space-grotesk);
+  /* World extras (see lib/world). Defaults are today's look; a world overrides them. */
+  --world-display-font: var(--font-sans);
+  --world-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --world-btn-shadow: none;
+  --world-bg-fx: none;
+  --world-bg-size: auto;
+  --preview-bg: var(--card);
+  /* Chrome accents: three levels. Today's look is violet / blue / emerald; a world sets them to its own accent. */
+  --brand: oklch(0.606 0.25 292.717);
+  --brand-text: oklch(0.491 0.27 292.581);
+  --brand-2: oklch(0.546 0.245 262.881);
+  --brand-2-text: oklch(0.488 0.243 264.376);
+  --brand-3: oklch(0.596 0.145 163.225);
+  --brand-3-text: oklch(0.508 0.118 165.612);
+  --brand-fg: oklch(1 0 0);
   --background: oklch(1 0 0);
   --foreground: oklch(0.12 0 0);
   --card: oklch(1 0 0);
@@ -87,6 +114,13 @@
 }
 
 .dark {
+  --brand: oklch(0.702 0.183 293.541);
+  --brand-text: oklch(0.702 0.183 293.541);
+  --brand-2: oklch(0.623 0.214 259.815);
+  --brand-2-text: oklch(0.707 0.165 254.624);
+  --brand-3: oklch(0.696 0.17 162.48);
+  --brand-3-text: oklch(0.696 0.17 162.48);
+  --world-card-shadow: 0 2px 16px rgba(0, 0, 0, 0.4);
   --background: oklch(0.145 0 0);
   --preview-dot: oklch(1 0 0 / 0.06);
   --preview-vignette: oklch(0 0 0 / 0.35);
@@ -128,6 +162,10 @@
   }
   body {
     @apply bg-background text-foreground;
+    /* A world can paint a glow, grid or blobs behind the whole page. */
+    background-image: var(--world-bg-fx);
+    background-size: var(--world-bg-size);
+    background-attachment: fixed;
   }
   html {
     @apply font-sans;

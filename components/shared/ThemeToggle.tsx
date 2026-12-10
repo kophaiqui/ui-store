@@ -2,9 +2,11 @@
 
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
+import { useWorld } from "@/components/shared/WorldProvider";
 
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme();
+  const { current } = useWorld();
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   if (!mounted) return <div className="h-8 w-8" />;
@@ -12,8 +14,10 @@ export function ThemeToggle() {
   return (
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      aria-label="Toggle theme"
-      className="flex h-8 w-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+      disabled={current.darkOnly}
+      aria-label={current.darkOnly ? `${current.name} is dark-only` : "Toggle theme"}
+      title={current.darkOnly ? `${current.name} is dark-only` : undefined}
+      className="flex h-8 w-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-muted hover:text-foreground disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent"
     >
       {theme === "dark" ? (
         <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">

@@ -5,9 +5,12 @@ import { ThemeProvider } from "@/components/shared/ThemeProvider";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { Analytics } from "@vercel/analytics/next";
+import { WorldProvider } from "@/components/shared/WorldProvider";
+import { worldFontClasses } from "@/lib/world/fonts";
+import { buildWorldCss, getWorlds, worldBootScript } from "@/lib/world";
 
 const spaceGrotesk = Space_Grotesk({
-  variable: "--font-sans",
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
@@ -46,13 +49,20 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${geistMono.variable} font-sans`} suppressHydrationWarning>
+    <html lang="en" className={`${spaceGrotesk.variable} ${geistMono.variable} ${worldFontClasses} font-sans`} suppressHydrationWarning>
+      <head>
+        {/* World tokens come from registry/styles.json. The boot script sets data-world before first paint. */}
+        <style dangerouslySetInnerHTML={{ __html: buildWorldCss() }} />
+        <script dangerouslySetInnerHTML={{ __html: worldBootScript() }} />
+      </head>
       <body className="min-h-screen flex flex-col bg-background text-foreground antialiased">
-        <ThemeProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-        </ThemeProvider>
+        <WorldProvider worlds={getWorlds()}>
+          <ThemeProvider>
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </ThemeProvider>
+        </WorldProvider>
         <Analytics />
       </body>
     </html>

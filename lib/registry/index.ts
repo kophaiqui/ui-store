@@ -77,6 +77,11 @@ export type StyleMeta = {
   status: StyleStatus;
   accent: string;
   modes?: StyleMode;
+  /** Site-wide look: CSS variable block per mode plus a font pairing (slugs from fonts.json). */
+  world?: {
+    tokens: { light: Record<string, string>; dark: Record<string, string> };
+    typography: { heading: string; body: string };
+  };
 };
 
 export function getAllComponents(): Record<string, ComponentMeta> {

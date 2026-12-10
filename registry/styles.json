@@ -13,7 +13,67 @@
     "description": "Translucent frosted surfaces with backdrop blur, luminous edges, and layered depth floating over colorful backdrops.",
     "status": "available",
     "accent": "#38bdf8",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "plus-jakarta-sans",
+        "body": "plus-jakarta-sans"
+      },
+      "tokens": {
+        "light": {
+          "background": "#e9f0f8",
+          "foreground": "#0f172a",
+          "card": "rgba(255,255,255,.55)",
+          "card-foreground": "#0f172a",
+          "popover": "#f1f5f9",
+          "popover-foreground": "#0f172a",
+          "primary": "#0284c7",
+          "primary-foreground": "#ffffff",
+          "secondary": "rgba(255,255,255,.4)",
+          "secondary-foreground": "#0f172a",
+          "muted": "rgba(255,255,255,.45)",
+          "muted-foreground": "#475569",
+          "accent": "rgba(255,255,255,.6)",
+          "accent-foreground": "#0f172a",
+          "border": "rgba(15,23,42,.10)",
+          "input": "rgba(15,23,42,.14)",
+          "ring": "#0ea5e9",
+          "radius": "1.125rem",
+          "world-card-shadow": "0 8px 30px rgba(15,23,42,.08), inset 0 1px 0 rgba(255,255,255,.6)",
+          "world-btn-shadow": "inset 0 1px 0 rgba(255,255,255,.55), 0 2px 6px rgba(15,23,42,.08)",
+          "world-bg-fx": "radial-gradient(40% 50% at 12% 6%, rgba(56,189,248,.38), transparent 70%), radial-gradient(35% 45% at 88% 16%, rgba(167,139,250,.34), transparent 70%), radial-gradient(40% 40% at 55% 92%, rgba(244,114,182,.22), transparent 70%)",
+          "preview-bg": "rgba(255,255,255,.28)",
+          "brand": "#0ea5e9",
+          "brand-text": "#0369a1"
+        },
+        "dark": {
+          "background": "#0b1220",
+          "foreground": "#e2e8f0",
+          "card": "rgba(255,255,255,.06)",
+          "card-foreground": "#e2e8f0",
+          "popover": "#111a2e",
+          "popover-foreground": "#e2e8f0",
+          "primary": "#38bdf8",
+          "primary-foreground": "#0b1220",
+          "secondary": "rgba(255,255,255,.05)",
+          "secondary-foreground": "#e2e8f0",
+          "muted": "rgba(255,255,255,.04)",
+          "muted-foreground": "#94a3b8",
+          "accent": "rgba(255,255,255,.1)",
+          "accent-foreground": "#e2e8f0",
+          "border": "rgba(255,255,255,.12)",
+          "input": "rgba(255,255,255,.14)",
+          "ring": "#38bdf8",
+          "radius": "1.125rem",
+          "world-card-shadow": "0 10px 40px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.08)",
+          "world-btn-shadow": "inset 0 1px 0 rgba(255,255,255,.15), 0 0 14px rgba(56,189,248,.18)",
+          "world-bg-fx": "radial-gradient(40% 50% at 12% 6%, rgba(56,189,248,.22), transparent 70%), radial-gradient(35% 45% at 88% 16%, rgba(139,92,246,.26), transparent 70%), radial-gradient(40% 40% at 55% 92%, rgba(236,72,153,.14), transparent 70%)",
+          "preview-bg": "rgba(255,255,255,.03)",
+          "brand": "#38bdf8",
+          "brand-text": "#7dd3fc"
+        }
+      }
+    }
   },
   "minimal": {
     "name": "Minimal",
@@ -21,7 +81,65 @@
     "description": "Hairline borders, generous whitespace, and restrained typography. Nothing on screen but the essentials.",
     "status": "available",
     "accent": "#a1a1aa",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "ibm-plex-sans",
+        "body": "ibm-plex-sans"
+      },
+      "tokens": {
+        "light": {
+          "background": "#fafafa",
+          "foreground": "#111111",
+          "card": "#fafafa",
+          "card-foreground": "#111111",
+          "popover": "#fafafa",
+          "popover-foreground": "#111111",
+          "primary": "#111111",
+          "primary-foreground": "#fafafa",
+          "secondary": "#f0f0f0",
+          "secondary-foreground": "#111111",
+          "muted": "#f0f0f0",
+          "muted-foreground": "#6b6b6b",
+          "accent": "#f0f0f0",
+          "accent-foreground": "#111111",
+          "border": "#e0e0e0",
+          "input": "#d4d4d4",
+          "ring": "#111111",
+          "radius": "0rem",
+          "world-card-shadow": "none",
+          "world-btn-shadow": "none",
+          "preview-bg": "#f4f4f4",
+          "brand": "#111111",
+          "brand-text": "#111111"
+        },
+        "dark": {
+          "background": "#0a0a0a",
+          "foreground": "#ededed",
+          "card": "#0a0a0a",
+          "card-foreground": "#ededed",
+          "popover": "#0a0a0a",
+          "popover-foreground": "#ededed",
+          "primary": "#ededed",
+          "primary-foreground": "#0a0a0a",
+          "secondary": "#141414",
+          "secondary-foreground": "#ededed",
+          "muted": "#141414",
+          "muted-foreground": "#8a8a8a",
+          "accent": "#141414",
+          "accent-foreground": "#ededed",
+          "border": "#262626",
+          "input": "#333333",
+          "ring": "#ededed",
+          "radius": "0rem",
+          "world-card-shadow": "none",
+          "world-btn-shadow": "none",
+          "preview-bg": "#0f0f0f",
+          "brand": "#ededed",
+          "brand-text": "#ededed"
+        }
+      }
+    }
   },
   "neobrutalism": {
     "name": "Neobrutalism",
@@ -29,7 +147,67 @@
     "description": "Thick outlines, blocky offset shadows, and unapologetic primary colors. Interfaces that refuse to be ignored.",
     "status": "available",
     "accent": "#facc15",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "archivo-black",
+        "body": "archivo"
+      },
+      "tokens": {
+        "light": {
+          "background": "#ffffff",
+          "foreground": "#09090b",
+          "card": "#ffffff",
+          "card-foreground": "#09090b",
+          "popover": "#ffffff",
+          "popover-foreground": "#09090b",
+          "primary": "#fde047",
+          "primary-foreground": "#09090b",
+          "secondary": "#fef9c3",
+          "secondary-foreground": "#09090b",
+          "muted": "#fef9c3",
+          "muted-foreground": "#3f3f46",
+          "accent": "#fde047",
+          "accent-foreground": "#09090b",
+          "border": "#09090b",
+          "input": "#09090b",
+          "ring": "#09090b",
+          "radius": "0rem",
+          "world-card-shadow": "5px 5px 0 #09090b",
+          "world-btn-shadow": "4px 4px 0 #09090b",
+          "preview-bg": "#fef9c3",
+          "preview-dot": "rgba(9,9,11,.16)",
+          "brand": "#fde047",
+          "brand-text": "#a16207"
+        },
+        "dark": {
+          "background": "#111111",
+          "foreground": "#ffffff",
+          "card": "#161616",
+          "card-foreground": "#ffffff",
+          "popover": "#161616",
+          "popover-foreground": "#ffffff",
+          "primary": "#fde047",
+          "primary-foreground": "#09090b",
+          "secondary": "#1c1a0a",
+          "secondary-foreground": "#ffffff",
+          "muted": "#1c1a0a",
+          "muted-foreground": "#d4d4d8",
+          "accent": "#fde047",
+          "accent-foreground": "#09090b",
+          "border": "#ffffff",
+          "input": "#ffffff",
+          "ring": "#ffffff",
+          "radius": "0rem",
+          "world-card-shadow": "5px 5px 0 rgba(255,255,255,.75)",
+          "world-btn-shadow": "4px 4px 0 rgba(255,255,255,.75)",
+          "preview-bg": "#1a1a1a",
+          "preview-dot": "rgba(255,255,255,.12)",
+          "brand": "#fde047",
+          "brand-text": "#fde047"
+        }
+      }
+    }
   },
   "neumorphism": {
     "name": "Neumorphism",
@@ -37,7 +215,67 @@
     "description": "Monochrome panels that appear pressed into or raised out of the background using paired soft shadows.",
     "status": "available",
     "accent": "#8b95a5",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "nunito",
+        "body": "nunito"
+      },
+      "tokens": {
+        "light": {
+          "background": "#e8ecf1",
+          "foreground": "#334155",
+          "card": "#e8ecf1",
+          "card-foreground": "#334155",
+          "popover": "#e8ecf1",
+          "popover-foreground": "#334155",
+          "primary": "#6366f1",
+          "primary-foreground": "#ffffff",
+          "secondary": "#e0e5ec",
+          "secondary-foreground": "#334155",
+          "muted": "#e0e5ec",
+          "muted-foreground": "#64748b",
+          "accent": "#dfe4ec",
+          "accent-foreground": "#4f46e5",
+          "border": "rgba(163,177,198,.45)",
+          "input": "rgba(163,177,198,.55)",
+          "ring": "#6366f1",
+          "radius": "1.25rem",
+          "world-card-shadow": "9px 9px 18px rgba(163,177,198,.6), -9px -9px 18px rgba(255,255,255,.85)",
+          "world-btn-shadow": "5px 5px 10px rgba(163,177,198,.6), -5px -5px 10px rgba(255,255,255,.85)",
+          "preview-bg": "#e8ecf1",
+          "preview-dot": "transparent",
+          "brand": "#6366f1",
+          "brand-text": "#4f46e5"
+        },
+        "dark": {
+          "background": "#1e293b",
+          "foreground": "#e2e8f0",
+          "card": "#1e293b",
+          "card-foreground": "#e2e8f0",
+          "popover": "#1e293b",
+          "popover-foreground": "#e2e8f0",
+          "primary": "#818cf8",
+          "primary-foreground": "#1e1b4b",
+          "secondary": "#243247",
+          "secondary-foreground": "#e2e8f0",
+          "muted": "#243247",
+          "muted-foreground": "#94a3b8",
+          "accent": "#27364d",
+          "accent-foreground": "#a5b4fc",
+          "border": "rgba(255,255,255,.06)",
+          "input": "rgba(255,255,255,.1)",
+          "ring": "#818cf8",
+          "radius": "1.25rem",
+          "world-card-shadow": "9px 9px 18px rgba(0,0,0,.55), -9px -9px 18px rgba(255,255,255,.04)",
+          "world-btn-shadow": "5px 5px 10px rgba(0,0,0,.5), -5px -5px 10px rgba(255,255,255,.04)",
+          "preview-bg": "#1e293b",
+          "preview-dot": "transparent",
+          "brand": "#818cf8",
+          "brand-text": "#a5b4fc"
+        }
+      }
+    }
   },
   "gradient": {
     "name": "Gradient",
@@ -45,7 +283,67 @@
     "description": "Bold multi-stop gradients, glowing accents, and saturated color that carries the entire interface.",
     "status": "available",
     "accent": "#d946ef",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "outfit",
+        "body": "outfit"
+      },
+      "tokens": {
+        "light": {
+          "background": "#ffffff",
+          "foreground": "#18181b",
+          "card": "#ffffff",
+          "card-foreground": "#18181b",
+          "popover": "#ffffff",
+          "popover-foreground": "#18181b",
+          "primary": "#7c3aed",
+          "primary-foreground": "#ffffff",
+          "secondary": "#fdf2f8",
+          "secondary-foreground": "#18181b",
+          "muted": "#fdf2f8",
+          "muted-foreground": "#52525b",
+          "accent": "#f5f3ff",
+          "accent-foreground": "#6d28d9",
+          "border": "#fce7f3",
+          "input": "rgba(124,58,237,.22)",
+          "ring": "#7c3aed",
+          "radius": "1.125rem",
+          "world-card-shadow": "0 2px 14px rgba(0,0,0,.06)",
+          "world-btn-shadow": "0 4px 15px rgba(124,58,237,.25)",
+          "world-bg-fx": "radial-gradient(60% 40% at 50% -5%, rgba(124,58,237,.12), transparent 70%), radial-gradient(40% 30% at 92% 8%, rgba(236,72,153,.10), transparent 70%)",
+          "preview-bg": "#fdf8ff",
+          "brand": "#7c3aed",
+          "brand-text": "#6d28d9"
+        },
+        "dark": {
+          "background": "#09090b",
+          "foreground": "#fafafa",
+          "card": "#18181b",
+          "card-foreground": "#fafafa",
+          "popover": "#18181b",
+          "popover-foreground": "#fafafa",
+          "primary": "#c026d3",
+          "primary-foreground": "#ffffff",
+          "secondary": "#1f1424",
+          "secondary-foreground": "#fafafa",
+          "muted": "#1f1424",
+          "muted-foreground": "#a1a1aa",
+          "accent": "#2a1533",
+          "accent-foreground": "#f0abfc",
+          "border": "#27272a",
+          "input": "#3f3f46",
+          "ring": "#e879f9",
+          "radius": "1.125rem",
+          "world-card-shadow": "0 8px 32px rgba(0,0,0,.45)",
+          "world-btn-shadow": "0 4px 15px rgba(217,70,239,.28)",
+          "world-bg-fx": "radial-gradient(60% 40% at 50% -5%, rgba(192,38,211,.20), transparent 70%), radial-gradient(40% 30% at 92% 8%, rgba(236,72,153,.12), transparent 70%)",
+          "preview-bg": "#111113",
+          "brand": "#d946ef",
+          "brand-text": "#f0abfc"
+        }
+      }
+    }
   },
   "retro": {
     "name": "Retro",
@@ -53,7 +351,67 @@
     "description": "Cream paper backgrounds, chunky outlines, hard offset shadows, and a warm sunset palette of orange, mustard, and brown.",
     "status": "available",
     "accent": "#e8743b",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "fraunces",
+        "body": "work-sans"
+      },
+      "tokens": {
+        "light": {
+          "background": "#f4ead5",
+          "foreground": "#3d2410",
+          "card": "#fdf6e3",
+          "card-foreground": "#3d2410",
+          "popover": "#fdf6e3",
+          "popover-foreground": "#3d2410",
+          "primary": "#e8743b",
+          "primary-foreground": "#2c1a0e",
+          "secondary": "#fbe9c6",
+          "secondary-foreground": "#3d2410",
+          "muted": "#fbe9c6",
+          "muted-foreground": "#7a5a3a",
+          "accent": "#fbe9c6",
+          "accent-foreground": "#3d2410",
+          "border": "#3d2410",
+          "input": "#3d2410",
+          "ring": "#e8743b",
+          "radius": "0.25rem",
+          "world-card-shadow": "5px 5px 0 #3d2410",
+          "world-btn-shadow": "3px 3px 0 #3d2410",
+          "preview-bg": "#efe3c6",
+          "preview-dot": "rgba(61,36,16,.14)",
+          "brand": "#e8743b",
+          "brand-text": "#c2551f"
+        },
+        "dark": {
+          "background": "#100e1b",
+          "foreground": "#f5f3ff",
+          "card": "#161324",
+          "card-foreground": "#f5f3ff",
+          "popover": "#161324",
+          "popover-foreground": "#f5f3ff",
+          "primary": "#a78bfa",
+          "primary-foreground": "#1b1530",
+          "secondary": "#1e1936",
+          "secondary-foreground": "#f5f3ff",
+          "muted": "#1e1936",
+          "muted-foreground": "#c4b5fd",
+          "accent": "#1e1936",
+          "accent-foreground": "#c4b5fd",
+          "border": "#a78bfa",
+          "input": "#a78bfa",
+          "ring": "#a78bfa",
+          "radius": "0.25rem",
+          "world-card-shadow": "5px 5px 0 #a78bfa",
+          "world-btn-shadow": "3px 3px 0 #6d28d9",
+          "preview-bg": "#13101f",
+          "preview-dot": "rgba(167,139,250,.14)",
+          "brand": "#a78bfa",
+          "brand-text": "#c4b5fd"
+        }
+      }
+    }
   },
   "terminal": {
     "name": "Terminal",
@@ -61,7 +419,67 @@
     "description": "Pure black canvas, phosphor-green monospace type, blinking cursors, and bracketed labels — the interface as a console.",
     "status": "available",
     "accent": "#22c55e",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "jetbrains-mono",
+        "body": "jetbrains-mono"
+      },
+      "tokens": {
+        "light": {
+          "background": "#fafafa",
+          "foreground": "#18181b",
+          "card": "#ffffff",
+          "card-foreground": "#18181b",
+          "popover": "#ffffff",
+          "popover-foreground": "#18181b",
+          "primary": "#16a34a",
+          "primary-foreground": "#ffffff",
+          "secondary": "#f0fdf4",
+          "secondary-foreground": "#18181b",
+          "muted": "#f0fdf4",
+          "muted-foreground": "#52525b",
+          "accent": "#dcfce7",
+          "accent-foreground": "#15803d",
+          "border": "rgba(22,163,74,.35)",
+          "input": "#16a34a",
+          "ring": "#16a34a",
+          "radius": "0.1875rem",
+          "world-card-shadow": "none",
+          "world-btn-shadow": "none",
+          "preview-bg": "#f4f4f5",
+          "preview-dot": "rgba(22,163,74,.16)",
+          "brand": "#16a34a",
+          "brand-text": "#15803d"
+        },
+        "dark": {
+          "background": "#0a0a0a",
+          "foreground": "#e4e4e7",
+          "card": "#0f0f0f",
+          "card-foreground": "#e4e4e7",
+          "popover": "#0f0f0f",
+          "popover-foreground": "#e4e4e7",
+          "primary": "#22c55e",
+          "primary-foreground": "#000000",
+          "secondary": "#0b1a10",
+          "secondary-foreground": "#e4e4e7",
+          "muted": "#0b1a10",
+          "muted-foreground": "#a1a1aa",
+          "accent": "#0f2417",
+          "accent-foreground": "#22c55e",
+          "border": "rgba(34,197,94,.35)",
+          "input": "rgba(34,197,94,.5)",
+          "ring": "#22c55e",
+          "radius": "0.1875rem",
+          "world-card-shadow": "none",
+          "world-btn-shadow": "0 0 10px rgba(34,197,94,.35)",
+          "preview-bg": "#0d0d0d",
+          "preview-dot": "rgba(34,197,94,.14)",
+          "brand": "#22c55e",
+          "brand-text": "#22c55e"
+        }
+      }
+    }
   },
   "aurora": {
     "name": "Aurora",
@@ -69,7 +487,69 @@
     "description": "Deep night surfaces lit by drifting teal, indigo, and violet glows, with glassy panels floating on top.",
     "status": "available",
     "accent": "#2dd4bf",
-    "modes": "dark"
+    "modes": "dark",
+    "world": {
+      "typography": {
+        "heading": "sora",
+        "body": "sora"
+      },
+      "tokens": {
+        "light": {
+          "background": "#0b0820",
+          "foreground": "#eef2ff",
+          "card": "rgba(30,27,75,.45)",
+          "card-foreground": "#eef2ff",
+          "popover": "#1b1850",
+          "popover-foreground": "#eef2ff",
+          "primary": "#2dd4bf",
+          "primary-foreground": "#042f2e",
+          "secondary": "rgba(49,46,129,.3)",
+          "secondary-foreground": "#eef2ff",
+          "muted": "rgba(49,46,129,.3)",
+          "muted-foreground": "#a5b4fc",
+          "accent": "rgba(99,102,241,.2)",
+          "accent-foreground": "#99f6e4",
+          "border": "rgba(129,140,248,.2)",
+          "input": "rgba(129,140,248,.3)",
+          "ring": "#5eead4",
+          "radius": "1.125rem",
+          "world-card-shadow": "0 0 30px rgba(45,212,191,.08), 0 8px 32px rgba(0,0,0,.5)",
+          "world-btn-shadow": "0 0 22px rgba(45,212,191,.32)",
+          "world-bg-fx": "radial-gradient(60% 45% at 50% -10%, rgba(45,212,191,.25), transparent 70%), radial-gradient(45% 40% at 88% 8%, rgba(139,92,246,.26), transparent 70%), radial-gradient(40% 40% at 8% 30%, rgba(99,102,241,.2), transparent 70%)",
+          "preview-bg": "rgba(11,8,32,.55)",
+          "preview-dot": "rgba(129,140,248,.14)",
+          "brand": "#2dd4bf",
+          "brand-text": "#5eead4"
+        },
+        "dark": {
+          "background": "#0b0820",
+          "foreground": "#eef2ff",
+          "card": "rgba(30,27,75,.45)",
+          "card-foreground": "#eef2ff",
+          "popover": "#1b1850",
+          "popover-foreground": "#eef2ff",
+          "primary": "#2dd4bf",
+          "primary-foreground": "#042f2e",
+          "secondary": "rgba(49,46,129,.3)",
+          "secondary-foreground": "#eef2ff",
+          "muted": "rgba(49,46,129,.3)",
+          "muted-foreground": "#a5b4fc",
+          "accent": "rgba(99,102,241,.2)",
+          "accent-foreground": "#99f6e4",
+          "border": "rgba(129,140,248,.2)",
+          "input": "rgba(129,140,248,.3)",
+          "ring": "#5eead4",
+          "radius": "1.125rem",
+          "world-card-shadow": "0 0 30px rgba(45,212,191,.08), 0 8px 32px rgba(0,0,0,.5)",
+          "world-btn-shadow": "0 0 22px rgba(45,212,191,.32)",
+          "world-bg-fx": "radial-gradient(60% 45% at 50% -10%, rgba(45,212,191,.25), transparent 70%), radial-gradient(45% 40% at 88% 8%, rgba(139,92,246,.26), transparent 70%), radial-gradient(40% 40% at 8% 30%, rgba(99,102,241,.2), transparent 70%)",
+          "preview-bg": "rgba(11,8,32,.55)",
+          "preview-dot": "rgba(129,140,248,.14)",
+          "brand": "#2dd4bf",
+          "brand-text": "#5eead4"
+        }
+      }
+    }
   },
   "pixel": {
     "name": "Pixel",
@@ -77,7 +557,71 @@
     "description": "Hard pixel edges, chunky monospace type, blocky shadows, and a vivid retro-game palette. No anti-aliasing allowed.",
     "status": "available",
     "accent": "#ef476f",
-    "modes": "dark"
+    "modes": "dark",
+    "world": {
+      "typography": {
+        "heading": "press-start-2p",
+        "body": "jetbrains-mono"
+      },
+      "tokens": {
+        "light": {
+          "background": "#0d0d12",
+          "foreground": "#f4f4f5",
+          "card": "#0d0d12",
+          "card-foreground": "#f4f4f5",
+          "popover": "#0d0d12",
+          "popover-foreground": "#f4f4f5",
+          "primary": "#ef476f",
+          "primary-foreground": "#000000",
+          "secondary": "#16161f",
+          "secondary-foreground": "#f4f4f5",
+          "muted": "#16161f",
+          "muted-foreground": "#a1a1aa",
+          "accent": "#16161f",
+          "accent-foreground": "#06d6a0",
+          "border": "#ef476f",
+          "input": "#06d6a0",
+          "ring": "#06d6a0",
+          "radius": "0rem",
+          "world-card-shadow": "6px 6px 0 #000",
+          "world-btn-shadow": "4px 4px 0 #000",
+          "world-bg-fx": "linear-gradient(rgba(6,214,160,.06) 2px, transparent 2px), linear-gradient(90deg, rgba(6,214,160,.06) 2px, transparent 2px)",
+          "world-bg-size": "32px 32px",
+          "preview-bg": "#0a0a0f",
+          "preview-dot": "rgba(239,71,111,.14)",
+          "brand": "#ef476f",
+          "brand-text": "#06d6a0"
+        },
+        "dark": {
+          "background": "#0d0d12",
+          "foreground": "#f4f4f5",
+          "card": "#0d0d12",
+          "card-foreground": "#f4f4f5",
+          "popover": "#0d0d12",
+          "popover-foreground": "#f4f4f5",
+          "primary": "#ef476f",
+          "primary-foreground": "#000000",
+          "secondary": "#16161f",
+          "secondary-foreground": "#f4f4f5",
+          "muted": "#16161f",
+          "muted-foreground": "#a1a1aa",
+          "accent": "#16161f",
+          "accent-foreground": "#06d6a0",
+          "border": "#ef476f",
+          "input": "#06d6a0",
+          "ring": "#06d6a0",
+          "radius": "0rem",
+          "world-card-shadow": "6px 6px 0 #000",
+          "world-btn-shadow": "4px 4px 0 #000",
+          "world-bg-fx": "linear-gradient(rgba(6,214,160,.06) 2px, transparent 2px), linear-gradient(90deg, rgba(6,214,160,.06) 2px, transparent 2px)",
+          "world-bg-size": "32px 32px",
+          "preview-bg": "#0a0a0f",
+          "preview-dot": "rgba(239,71,111,.14)",
+          "brand": "#ef476f",
+          "brand-text": "#06d6a0"
+        }
+      }
+    }
   },
   "material": {
     "name": "Material",
@@ -85,6 +629,66 @@
     "description": "Tonal surfaces, soft elevation shadows, pill-shaped buttons, and a confident accent — clean Material-style hierarchy.",
     "status": "available",
     "accent": "#6750a4",
-    "modes": "both"
+    "modes": "both",
+    "world": {
+      "typography": {
+        "heading": "roboto",
+        "body": "roboto"
+      },
+      "tokens": {
+        "light": {
+          "background": "#fef7ff",
+          "foreground": "#1d1b20",
+          "card": "#f3edf7",
+          "card-foreground": "#1d1b20",
+          "popover": "#f3edf7",
+          "popover-foreground": "#1d1b20",
+          "primary": "#6750a4",
+          "primary-foreground": "#ffffff",
+          "secondary": "#e8def8",
+          "secondary-foreground": "#1d192b",
+          "muted": "#ece6f0",
+          "muted-foreground": "#49454f",
+          "accent": "#e8def8",
+          "accent-foreground": "#1d192b",
+          "border": "#cac4d0",
+          "input": "#79747e",
+          "ring": "#6750a4",
+          "radius": "1.25rem",
+          "world-card-shadow": "0 1px 3px rgba(103,80,164,.14), 0 1px 2px rgba(0,0,0,.06)",
+          "world-btn-shadow": "0 1px 2px rgba(0,0,0,.15)",
+          "preview-bg": "#f7f2fa",
+          "preview-dot": "transparent",
+          "brand": "#6750a4",
+          "brand-text": "#6750a4"
+        },
+        "dark": {
+          "background": "#141218",
+          "foreground": "#e6e0e9",
+          "card": "#211f26",
+          "card-foreground": "#e6e0e9",
+          "popover": "#211f26",
+          "popover-foreground": "#e6e0e9",
+          "primary": "#d0bcff",
+          "primary-foreground": "#381e72",
+          "secondary": "#4a4458",
+          "secondary-foreground": "#e8def8",
+          "muted": "#2b2930",
+          "muted-foreground": "#cac4d0",
+          "accent": "#4a4458",
+          "accent-foreground": "#e8def8",
+          "border": "#49454f",
+          "input": "#938f99",
+          "ring": "#d0bcff",
+          "radius": "1.25rem",
+          "world-card-shadow": "0 1px 3px rgba(0,0,0,.4)",
+          "world-btn-shadow": "0 1px 2px rgba(0,0,0,.3)",
+          "preview-bg": "#1d1b20",
+          "preview-dot": "transparent",
+          "brand": "#d0bcff",
+          "brand-text": "#d0bcff"
+        }
+      }
+    }
   }
 }

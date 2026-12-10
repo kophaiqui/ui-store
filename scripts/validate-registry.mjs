@@ -134,6 +134,34 @@ for (const [slug, meta] of Object.entries(templates)) {
   }
 }
 
+// Worlds (plan 11): tokens must exist for both modes with identical keys, and
+// font slugs must be real entries in fonts.json.
+const fonts = JSON.parse(fs.readFileSync(path.join(root, "registry", "fonts.json"), "utf8"));
+for (const [id, meta] of Object.entries(styles)) {
+  const world = meta.world;
+  if (!world) {
+    if (id !== "default" && meta.status === "available") errors.push(`style "${id}": available but has no world`);
+    continue;
+  }
+  const light = world.tokens?.light;
+  const dark = world.tokens?.dark;
+  if (!light || !dark) {
+    errors.push(`style "${id}": world.tokens needs both light and dark`);
+  } else {
+    const l = Object.keys(light).sort().join(",");
+    const d = Object.keys(dark).sort().join(",");
+    if (l !== d) errors.push(`style "${id}": light and dark tokens have different keys`);
+    for (const key of ["background", "foreground", "card", "primary", "primary-foreground", "border"]) {
+      if (!(key in light)) errors.push(`style "${id}": world.tokens.light is missing "${key}"`);
+    }
+  }
+  for (const role of ["heading", "body"]) {
+    const slug = world.typography?.[role];
+    if (!slug) errors.push(`style "${id}": world.typography.${role} is missing`);
+    else if (!fonts[slug]) errors.push(`style "${id}": world.typography.${role} "${slug}" is not in fonts.json`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`✗ ${errors.length} registry validation error(s):\n`);
   for (const e of errors) console.error(`  - ${e}`);
