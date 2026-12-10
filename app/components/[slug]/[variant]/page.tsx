@@ -2,11 +2,9 @@ import fs from "fs";
 import path from "path";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getDesign, getAllDesigns, getDesignStyle, getStyle, getAllStyles } from "@/lib/registry";
+import { getDesign, getAllDesigns, getStyle } from "@/lib/registry";
 import { getDesignCode } from "@/lib/getDesignCode";
 import { DesignViewer } from "@/components/shared/DesignViewer";
-import { PropExplorer } from "@/components/shared/PropExplorer";
-import { StyleVariantSwitcher } from "@/components/shared/StyleVariantSwitcher";
 import type { Metadata } from "next";
 
 type Props = { params: Promise<{ slug: string; variant: string }> };
@@ -53,28 +51,8 @@ export default async function ComponentVariantPage({ params }: Props) {
   const styleMeta = getStyle(styleId);
   const styleConfig = await loadStyleConfig(meta.category, slug, variant);
 
-  // Collect available style variants for this component from the filesystem
-  const stylesDir = path.join(process.cwd(), "designs", meta.category, slug, "styles");
-  const allStyles = getAllStyles();
-  let styleFileIds: string[] = ["default"];
-  try {
-    styleFileIds = fs
-      .readdirSync(stylesDir)
-      .filter((f) => f.endsWith(".ts"))
-      .map((f) => f.replace(".ts", ""));
-  } catch {}
-
-  const styleOptions = styleFileIds
-    .filter((id) => allStyles[id]?.status === "available")
-    .map((id) => ({
-      id,
-      name: allStyles[id]?.name ?? id,
-      accent: allStyles[id]?.accent ?? "#a1a1aa",
-      modes: allStyles[id]?.modes,
-    }));
-
   return (
-    <div className="px-8 py-10 max-w-4xl">
+    <div className="px-8 py-10 max-w-5xl">
 
       {/* Breadcrumb */}
       <nav className="mb-8 flex items-center gap-1.5 text-sm text-muted-foreground">
@@ -102,7 +80,7 @@ export default async function ComponentVariantPage({ params }: Props) {
 
       {/* Header */}
       <div className="mb-3 flex flex-wrap items-center gap-3">
-        <h1 className="text-4xl font-bold tracking-tight">{meta.name}</h1>
+        <h1 className="font-display text-4xl font-bold tracking-tight">{meta.name}</h1>
         <span className="rounded-full border border-border/60 px-2.5 py-0.5 text-xs capitalize text-muted-foreground">
           {meta.category}
         </span>
@@ -128,26 +106,10 @@ export default async function ComponentVariantPage({ params }: Props) {
         {meta.description}
       </p>
 
-      {/* Style variant switcher */}
-      <StyleVariantSwitcher slug={slug} current={variant} options={styleOptions} />
-
       {/* Preview + Code viewer */}
       <Section label="Preview">
         <DesignViewer slug={slug} meta={meta} code={code} styleConfig={styleConfig} variant={variant} />
       </Section>
-
-      {/* Props table with live explorer */}
-      {meta.props && meta.props.length > 0 && (
-        <Section label="Props">
-          <PropExplorer
-            slug={slug}
-            category={meta.category}
-            props={meta.props}
-            componentName={"UI" + meta.name.replace(/\s+/g, "")}
-            styleConfig={styleConfig}
-          />
-        </Section>
-      )}
 
       {/* Tags */}
       <Section label="Tags">

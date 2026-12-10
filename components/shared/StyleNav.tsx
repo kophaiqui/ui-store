@@ -22,7 +22,7 @@ function GridIcon({ className }: { className?: string }) {
 }
 
 const ACTIVE_RAIL =
-  "bg-violet-500/[0.08] text-foreground before:absolute before:inset-y-1 before:left-0 before:w-[2px] before:rounded-full before:bg-violet-500";
+  "bg-brand/[0.08] text-foreground before:absolute before:inset-y-1 before:left-0 before:w-[2px] before:rounded-full before:bg-brand";
 const INACTIVE_RAIL = "text-muted-foreground hover:bg-muted/60 hover:text-foreground";
 
 // ── Left rail — Overview + flat component list (each links to its detail page) ─
@@ -56,7 +56,7 @@ export function StyleSidebar({
           isOverview ? ACTIVE_RAIL : INACTIVE_RAIL
         )}
       >
-        <GridIcon className={cn(isOverview ? "text-violet-400" : "text-muted-foreground/50")} />
+        <GridIcon className={cn(isOverview ? "text-brand-text" : "text-muted-foreground/50")} />
         Overview
       </Link>
 

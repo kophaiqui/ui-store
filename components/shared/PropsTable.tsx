@@ -29,13 +29,13 @@ export function PropsTable({ props }: Props) {
                 {p.name}
               </td>
               <td className="px-4 py-3">
-                <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-violet-400 dark:text-violet-300">
+                <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-brand-text">
                   {p.type}
                 </code>
               </td>
               <td className="px-4 py-3">
                 {p.default !== "—" ? (
-                  <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-amber-500 dark:text-amber-400">
+                  <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-brand-3-text">
                     {p.default}
                   </code>
                 ) : (

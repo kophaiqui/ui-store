@@ -2,17 +2,21 @@ import Link from "next/link";
 import { ThemeToggle } from "@/components/shared/ThemeToggle";
 import { NavLink } from "@/components/layout/NavLink";
 import { Logo } from "@/components/shared/Logo";
+import { WorldNavLink } from "@/components/layout/WorldNavLink";
+import { MoreMenu } from "@/components/layout/MoreMenu";
+import { WorldPicker } from "@/components/shared/WorldPicker";
 
+// Four main links (Components and World are rendered by hand: World follows the picked world). The rest live under "More" so the bar never crowds the search box.
 const NAV = [
-  { label: "Home",       href: "/"           },
-  { label: "Documents",  href: "/documents"  },
-  { label: "Components", href: "/components" },
-  { label: "Colors",     href: "/colors"     },
-  { label: "Typography", href: "/fonts"      },
-  { label: "Styles",     href: "/style"      },
-  { label: "Motion",     href: "/motion"     },
   { label: "Templates",  href: "/template"   },
-  { label: "Demo",       href: "/demo"       },
+  { label: "Docs",       href: "/documents"  },
+];
+
+const MORE = [
+  { label: "Colors",     href: "/colors" },
+  { label: "Typography", href: "/fonts"  },
+  { label: "Motion",     href: "/motion" },
+  { label: "Demo",       href: "/demo"   },
 ];
 
 export default function Header() {
@@ -23,14 +27,17 @@ export default function Header() {
         {/* Logo — left */}
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo size={26} />
-          <span className="text-base font-bold tracking-tight">that one ui</span>
+          <span className="font-display text-base font-bold tracking-tight">that one ui</span>
         </Link>
 
         {/* Nav — absolutely centered */}
         <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-1 sm:flex">
+          <NavLink href="/components" label="Components" />
+          <WorldNavLink />
           {NAV.map((item) => (
             <NavLink key={item.href} href={item.href} label={item.label} />
           ))}
+          <MoreMenu items={MORE} />
         </nav>
 
         {/* Actions — right */}
@@ -43,6 +50,7 @@ export default function Header() {
             <kbd className="ml-4 rounded border border-border/60 px-1.5 py-0.5 text-[0.625rem] text-muted-foreground/70">⌘K</kbd>
           </button>
 
+          <WorldPicker />
           <ThemeToggle />
 
           <a

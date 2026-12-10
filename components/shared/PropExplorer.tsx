@@ -129,7 +129,7 @@ export function PropExplorer({ slug, category, props, componentName, styleConfig
                   className={cn(
                     "transition-colors",
                     isClickable ? "cursor-pointer" : "",
-                    isActive ? "bg-emerald-500/[0.05]" : "hover:bg-muted/20"
+                    isActive ? "bg-brand/[0.05]" : "hover:bg-muted/20"
                   )}
                 >
                   <td className="px-4 py-3">
@@ -137,7 +137,7 @@ export function PropExplorer({ slug, category, props, componentName, styleConfig
                       <span
                         className={cn(
                           "font-mono text-[0.8125rem] font-medium transition-colors",
-                          isActive ? "text-emerald-400" : "text-foreground"
+                          isActive ? "text-brand-text" : "text-foreground"
                         )}
                       >
                         {p.name}
@@ -149,7 +149,7 @@ export function PropExplorer({ slug, category, props, componentName, styleConfig
                           strokeLinecap="round" strokeLinejoin="round"
                           className={cn(
                             "shrink-0 transition-all duration-200",
-                            isActive ? "rotate-90 text-emerald-500" : "text-muted-foreground/40"
+                            isActive ? "rotate-90 text-brand-text" : "text-muted-foreground/40"
                           )}
                         >
                           <path d="M2.5 1.5 6 4.5 2.5 7.5" />
@@ -158,13 +158,13 @@ export function PropExplorer({ slug, category, props, componentName, styleConfig
                     </div>
                   </td>
                   <td className="px-4 py-3">
-                    <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-violet-400 dark:text-violet-300">
+                    <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-brand-text">
                       {p.type}
                     </code>
                   </td>
                   <td className="px-4 py-3">
                     {p.default !== "—" && p.default !== "undefined" ? (
-                      <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-amber-500 dark:text-amber-400">
+                      <code className="rounded-md bg-muted/60 px-1.5 py-0.5 font-mono text-[0.75rem] text-brand-3-text">
                         {p.default}
                       </code>
                     ) : (
@@ -192,7 +192,7 @@ export function PropExplorer({ slug, category, props, componentName, styleConfig
             {/* Header: prop name on the left, tab toggle on the right */}
             <div className="flex items-center justify-between border-b border-border/80 px-5 py-3">
               <div className="flex items-center gap-2.5">
-                <span className="font-mono text-[0.75rem] font-medium text-emerald-400">
+                <span className="font-mono text-[0.75rem] font-medium text-brand-text">
                   {selected.name}
                 </span>
                 <span className="text-[0.6875rem] text-muted-foreground/70">

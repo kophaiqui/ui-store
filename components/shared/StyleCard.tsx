@@ -22,7 +22,7 @@ export function StyleCard({ id, meta, count }: Props) {
         <div className="mb-1 flex items-center gap-2">
           <span className="text-sm font-semibold">{meta.name}</span>
           {available ? (
-            <span className="rounded-full bg-emerald-500/10 px-1.5 py-0.5 text-[0.625rem] font-medium text-emerald-500">
+            <span className="rounded-full bg-brand/10 px-1.5 py-0.5 text-[0.625rem] font-medium text-brand-text">
               {count} component{count === 1 ? "" : "s"}
             </span>
           ) : (

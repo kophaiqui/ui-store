@@ -13,7 +13,7 @@ export default function ComponentsPage() {
       <div className="mb-10">
         <h1 className="mb-1 text-3xl font-bold tracking-tight">Components</h1>
         <p className="text-[0.9375rem] text-muted-foreground">
-          {Object.keys(designs).length} designs across {categories.length} categories — click any to see the code.
+          {Object.keys(designs).length} designs across {categories.length} categories — shown in the world you picked in the header.
         </p>
       </div>
 
@@ -24,9 +24,9 @@ export default function ComponentsPage() {
             <h2 className="mb-5 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
               {cat}
             </h2>
-            <div className="space-y-4">
+            <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
               {items.map(([slug, meta]) => (
-                <div key={slug} id={slug} className="scroll-mt-20">
+                <div key={slug} id={slug} className={`scroll-mt-20 ${cat === "sections" ? "xl:col-span-2" : ""}`}>
                   <ComponentPanel slug={slug} meta={meta} />
                 </div>
               ))}

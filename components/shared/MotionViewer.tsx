@@ -69,7 +69,7 @@ export function MotionViewer({ slug, meta, code }: Props) {
             onClick={handleDownload}
             className={cn(
               "flex items-center gap-1.5 rounded px-2 py-1 text-[0.6875rem] font-medium transition-colors",
-              downloaded ? "text-emerald-500" : "text-muted-foreground hover:text-foreground"
+              downloaded ? "text-brand-text" : "text-muted-foreground hover:text-foreground"
             )}
           >
             {downloaded ? <Check size={12} /> : <Download size={12} />}
@@ -80,7 +80,7 @@ export function MotionViewer({ slug, meta, code }: Props) {
             title="Copy the pattern source, ready to paste to an AI agent"
             className={cn(
               "flex items-center gap-1.5 rounded px-2 py-1 text-[0.6875rem] font-medium transition-colors",
-              copiedForAI ? "text-emerald-500" : "text-muted-foreground hover:text-foreground"
+              copiedForAI ? "text-brand-text" : "text-muted-foreground hover:text-foreground"
             )}
           >
             {copiedForAI ? <Check size={12} /> : <Bot size={12} />}

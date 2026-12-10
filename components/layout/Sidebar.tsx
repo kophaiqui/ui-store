@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { useWorld } from "@/components/shared/WorldProvider";
 
 export type SidebarVariant = { label: string; href: string };
 
@@ -480,34 +481,20 @@ function getSlug(href: string) {
   return href.split("/").pop() ?? "";
 }
 
-function ComponentItem({
-  item,
-  pathname,
-  open,
-  onToggle,
-}: {
-  item: SidebarItem;
-  pathname: string;
-  open: boolean;
-  onToggle: () => void;
-}) {
+function ComponentItem({ item, pathname, world }: { item: SidebarItem; pathname: string; world: string }) {
   const isActive = pathname === item.href || pathname.startsWith(item.href + "/");
-
-  const variants: SidebarVariant[] = item.variants?.length
-    ? item.variants
-    : [{ label: "Default", href: `${item.href}/default` }];
-
-  const slug = getSlug(item.href);
-  const Icon = SLUG_ICONS[slug];
+  const Icon = SLUG_ICONS[getSlug(item.href)];
 
   return (
     <li>
-      <button
-        onClick={onToggle}
+      <Link
+        // The world is chosen in the header, so each item goes straight to it.
+        href={`${item.href}/${world}`}
+        aria-current={isActive ? "page" : undefined}
         className={cn(
           "group relative flex w-full items-center justify-between rounded-md px-2 py-1.5 text-[0.875rem] font-medium transition-all duration-150",
           isActive
-            ? "bg-violet-500/[0.08] font-medium text-foreground before:absolute before:inset-y-1 before:left-0 before:w-[2px] before:rounded-full before:bg-violet-500"
+            ? "bg-brand/[0.08] font-medium text-foreground before:absolute before:inset-y-1 before:left-0 before:w-[2px] before:rounded-full before:bg-brand"
             : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
         )}
       >
@@ -516,43 +503,14 @@ function ComponentItem({
             <Icon
               className={cn(
                 "shrink-0 transition-colors",
-                isActive ? "text-violet-400" : "text-muted-foreground/50 group-hover:text-muted-foreground"
+                isActive ? "text-brand-text" : "text-muted-foreground/50 group-hover:text-muted-foreground"
               )}
             />
           )}
           {item.label}
         </span>
-        <Chevron open={open} />
-      </button>
-
-      {open && (
-        <ul className="mb-1 mt-0.5 ml-2 space-y-0.5 border-l border-border/50 pl-3">
-          {variants.map((v) => {
-            const isVariantActive = pathname === v.href;
-            return (
-              <li key={v.href}>
-                <Link
-                  href={v.href}
-                  className={cn(
-                    "flex items-center gap-1.5 rounded-md px-2 py-1 text-[0.8125rem] font-medium transition-colors",
-                    isVariantActive
-                      ? "font-medium text-violet-400"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  <span
-                    className={cn(
-                      "h-1 w-1 shrink-0 rounded-full transition-colors",
-                      isVariantActive ? "bg-violet-500" : "bg-muted-foreground/30"
-                    )}
-                  />
-                  {v.label}
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      )}
+        {item.new && <span className="rounded-full bg-brand/15 px-1.5 py-px text-[0.625rem] font-semibold text-brand-text">new</span>}
+      </Link>
     </li>
   );
 }
@@ -560,30 +518,42 @@ function ComponentItem({
 function Category({
   section,
   pathname,
-  openSlugs,
+  world,
+  open,
+  forceOpen,
   onToggle,
 }: {
   section: SidebarSection;
   pathname: string;
-  openSlugs: Set<string>;
-  onToggle: (slug: string) => void;
+  world: string;
+  open: boolean;
+  forceOpen: boolean;
+  onToggle: () => void;
 }) {
+  const shown = open || forceOpen;
   return (
-    <div className="mb-4">
-      <p className="mb-1 px-2 py-1 text-[0.6875rem] font-semibold uppercase tracking-widest text-muted-foreground/50">
-        {section.title}
-      </p>
-      <ul className="space-y-0.5">
-        {section.items.map((item) => (
-          <ComponentItem
-            key={item.href}
-            item={item}
-            pathname={pathname}
-            open={openSlugs.has(getSlug(item.href))}
-            onToggle={() => onToggle(getSlug(item.href))}
-          />
-        ))}
-      </ul>
+    <div className="mb-2">
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={shown}
+        className="flex w-full items-center justify-between rounded-md px-2 py-1 text-[0.6875rem] font-semibold uppercase tracking-widest text-muted-foreground/60 transition-colors hover:text-foreground"
+      >
+        <span className="flex items-center gap-1.5">
+          <Chevron open={shown} />
+          {section.title}
+        </span>
+        <span className="rounded-full bg-muted px-1.5 py-px text-[0.625rem] font-medium tabular-nums text-muted-foreground">
+          {section.items.length}
+        </span>
+      </button>
+      {shown && (
+        <ul className="mt-0.5 space-y-0.5">
+          {section.items.map((item) => (
+            <ComponentItem key={item.href} item={item} pathname={pathname} world={world} />
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
@@ -592,60 +562,66 @@ type Props = { sections: SidebarSection[] };
 
 export function Sidebar({ sections }: Props) {
   const pathname = usePathname();
+  const { world } = useWorld();
   const isOverview = pathname === "/components";
+  const [query, setQuery] = useState("");
 
-  const allSlugs = sections.flatMap(s => s.items.map(i => getSlug(i.href)));
-  const activeSlugs = sections.flatMap(s =>
-    s.items.filter(i => pathname === i.href || pathname.startsWith(i.href + "/")).map(i => getSlug(i.href))
-  );
+  const isActiveItem = (i: SidebarItem) => pathname === i.href || pathname.startsWith(i.href + "/");
+  // Only the group being viewed is open. On the overview page nothing is current, so all are.
+  const [openTitles, setOpenTitles] = useState<Set<string>>(() => {
+    const current = sections.filter((s) => s.items.some(isActiveItem)).map((s) => s.title);
+    return new Set(current.length ? current : sections.map((s) => s.title));
+  });
 
-  const [openSlugs, setOpenSlugs] = useState<Set<string>>(() => new Set(activeSlugs));
-
-  const toggle = (slug: string) =>
-    setOpenSlugs(prev => {
+  const toggle = (title: string) =>
+    setOpenTitles((prev) => {
       const next = new Set(prev);
-      if (next.has(slug)) next.delete(slug);
-      else next.add(slug);
+      if (next.has(title)) next.delete(title);
+      else next.add(title);
       return next;
     });
 
-  const collapseAll = () => setOpenSlugs(new Set());
+  const q = query.trim().toLowerCase();
+  const visible = sections
+    .map((s) => ({ ...s, items: q ? s.items.filter((i) => i.label.toLowerCase().includes(q)) : s.items }))
+    .filter((s) => s.items.length > 0);
 
   return (
-    <nav className="px-3 pb-10 pt-2">
-      <div className="relative mb-4 flex items-center gap-1">
-        <Link
-          href="/components"
-          className={cn(
-            "relative flex flex-1 items-center gap-2 rounded-md px-2 py-2 text-[0.875rem] font-medium transition-all duration-150",
-            isOverview
-              ? "bg-violet-500/[0.08] text-foreground before:absolute before:inset-y-1.5 before:left-0 before:w-[2px] before:rounded-full before:bg-violet-500"
-              : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
-          )}
-        >
-          <GridIcon className={cn(isOverview ? "text-violet-400" : "text-muted-foreground/50")} />
-          Overview
-        </Link>
-        <button
-          onClick={collapseAll}
-          title="Collapse all"
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-muted-foreground/40 transition-colors hover:bg-muted/60 hover:text-foreground"
-        >
-          <svg width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3m13 0h-3a2 2 0 0 1-2-2v-3" />
-          </svg>
-        </button>
-      </div>
+    <nav className="px-3 pb-10 pt-2" aria-label="Components">
+      <Link
+        href="/components"
+        className={cn(
+          "relative mb-3 flex items-center gap-2 rounded-md px-2 py-2 text-[0.875rem] font-medium transition-all duration-150",
+          isOverview
+            ? "bg-brand/[0.08] text-foreground before:absolute before:inset-y-1.5 before:left-0 before:w-[2px] before:rounded-full before:bg-brand"
+            : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
+        )}
+      >
+        <GridIcon className={cn(isOverview ? "text-brand-text" : "text-muted-foreground/50")} />
+        Overview
+      </Link>
 
-      {sections.map((section) => (
+      <input
+        type="search"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="Filter components"
+        aria-label="Filter components"
+        className="mb-4 w-full rounded-md border border-input bg-background px-2.5 py-1.5 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/60 focus-visible:border-ring"
+      />
+
+      {visible.map((section) => (
         <Category
           key={section.title}
           section={section}
           pathname={pathname}
-          openSlugs={openSlugs}
-          onToggle={toggle}
+          world={world}
+          open={openTitles.has(section.title)}
+          forceOpen={!!q}
+          onToggle={() => toggle(section.title)}
         />
       ))}
+      {q && visible.length === 0 && <p className="px-2 text-sm text-muted-foreground">No component matches &ldquo;{query}&rdquo;.</p>}
     </nav>
   );
 }

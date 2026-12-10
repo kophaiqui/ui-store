@@ -27,7 +27,7 @@ function InlineCode({ children }: { children: React.ReactNode }) {
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="my-6 rounded-xl border border-violet-500/20 bg-violet-500/[0.05] px-5 py-4 text-[0.9375rem] leading-relaxed text-foreground/80">
+    <div className="my-6 rounded-xl border border-brand/20 bg-brand/[0.05] px-5 py-4 text-[0.9375rem] leading-relaxed text-foreground/80">
       {children}
     </div>
   );
@@ -116,7 +116,7 @@ export default function IntroductionPage() {
           { title: "Built to evolve", body: "Change your brand, extend a component, or drop one entirely without rewriting anything." },
         ].map(({ title, body }) => (
           <div key={title} className="flex items-start gap-3 rounded-lg border border-border/40 bg-card/20 px-4 py-3">
-            <span className="mt-[3px] h-1.5 w-1.5 shrink-0 rounded-full bg-violet-400" />
+            <span className="mt-[3px] h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
             <p className="text-[0.9375rem] leading-relaxed text-muted-foreground">
               <span className="font-semibold text-foreground">{title}</span> — {body}
             </p>
@@ -132,7 +132,7 @@ export default function IntroductionPage() {
             href={link.href}
             className="group flex items-start gap-3.5 rounded-xl border border-border/60 bg-card/40 p-4 transition-all duration-150 hover:border-border hover:bg-card"
           >
-            <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-border/60 bg-muted/40 text-muted-foreground transition-colors group-hover:border-violet-500/30 group-hover:bg-violet-500/[0.06] group-hover:text-violet-400">
+            <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-border/60 bg-muted/40 text-muted-foreground transition-colors group-hover:border-brand/30 group-hover:bg-brand/[0.06] group-hover:text-brand-text">
               {link.icon}
             </span>
             <div>
@@ -168,7 +168,7 @@ export default function IntroductionPage() {
           { n: "3", title: "Component.tsx is the source of truth", body: "No separate Preview files. Default props define the preview. One file, one contract." },
         ].map(({ n, title, body }) => (
           <div key={n} className="flex gap-4 rounded-xl border border-border/60 bg-card/40 p-4">
-            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet-500/10 text-[0.75rem] font-bold text-violet-400">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand/10 text-[0.75rem] font-bold text-brand-text">
               {n}
             </span>
             <div>
@@ -211,7 +211,7 @@ export default function IntroductionPage() {
         ].map(({ label, count, detail }) => (
           <div key={label} className="flex items-start gap-4 rounded-lg border border-border/40 bg-card/20 px-4 py-3">
             <span className="w-24 shrink-0 text-[0.9375rem] font-semibold text-foreground">{label}</span>
-            <span className="w-8 shrink-0 font-mono text-sm font-bold text-violet-400">{count}</span>
+            <span className="w-8 shrink-0 font-mono text-sm font-bold text-brand-text">{count}</span>
             <p className="text-[0.875rem] leading-relaxed text-muted-foreground">{detail}</p>
           </div>
         ))}

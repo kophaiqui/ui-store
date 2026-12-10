@@ -37,7 +37,7 @@ export function HeroShowcase() {
               Button
             </span>
             <div className="flex gap-1.5">
-              <span className="rounded-full bg-violet-500/10 dark:bg-violet-400/15 px-2 py-0.5 text-[0.5625rem] font-semibold text-violet-700 dark:text-violet-400">
+              <span className="rounded-full bg-brand/10 px-2 py-0.5 text-[0.5625rem] font-semibold text-brand-text">
                 styleConfig
               </span>
               <span className="rounded-full bg-muted px-2 py-0.5 text-[0.5625rem] font-medium text-muted-foreground">
@@ -48,10 +48,10 @@ export function HeroShowcase() {
 
           {/* Button variants */}
           <div className="flex flex-wrap items-center gap-2 rounded-xl border border-border/60 bg-background p-4">
-            <button className="rounded-md bg-blue-600 dark:bg-blue-500 px-3.5 py-1.5 text-[0.6875rem] font-semibold text-white">
+            <button className="rounded-md bg-brand-2 px-3.5 py-1.5 text-[0.6875rem] font-semibold text-brand-fg">
               Solid
             </button>
-            <button className="rounded-md border border-blue-500/50 dark:border-blue-400/50 px-3.5 py-1.5 text-[0.6875rem] font-semibold text-blue-700 dark:text-blue-400">
+            <button className="rounded-md border border-brand-2/50 px-3.5 py-1.5 text-[0.6875rem] font-semibold text-brand-2-text">
               Outline
             </button>
             <button className="rounded-md px-3.5 py-1.5 text-[0.6875rem] font-semibold text-muted-foreground">
@@ -64,13 +64,13 @@ export function HeroShowcase() {
 
           {/* Badge variants */}
           <div className="flex flex-wrap gap-2 rounded-xl border border-border/60 bg-background p-3.5">
-            <span className="rounded-full bg-violet-500/10 dark:bg-violet-400/15 px-2.5 py-0.5 text-[0.625rem] font-medium text-violet-700 dark:text-violet-400">
+            <span className="rounded-full bg-brand/10 px-2.5 py-0.5 text-[0.625rem] font-medium text-brand-text">
               Highlight
             </span>
-            <span className="rounded-full bg-blue-500/10 dark:bg-blue-400/15 px-2.5 py-0.5 text-[0.625rem] font-medium text-blue-700 dark:text-blue-400">
+            <span className="rounded-full bg-brand-2/10 px-2.5 py-0.5 text-[0.625rem] font-medium text-brand-2-text">
               Active
             </span>
-            <span className="rounded-full bg-emerald-500/10 dark:bg-emerald-400/15 px-2.5 py-0.5 text-[0.625rem] font-medium text-emerald-700 dark:text-emerald-400">
+            <span className="rounded-full bg-brand-3/10 px-2.5 py-0.5 text-[0.625rem] font-medium text-brand-3-text">
               Live
             </span>
             <span className="rounded-full bg-muted px-2.5 py-0.5 text-[0.625rem] font-medium text-muted-foreground">
@@ -89,7 +89,7 @@ export function HeroShowcase() {
                 <div
                   className={`h-3.5 w-3.5 shrink-0 rounded flex items-center justify-center border ${
                     checked
-                      ? "bg-blue-600 dark:bg-blue-500 border-blue-600 dark:border-blue-500"
+                      ? "bg-brand-2 border-brand-2"
                       : "border-border bg-background"
                   }`}
                 >
@@ -122,19 +122,19 @@ export function HeroShowcase() {
           {STYLE_OPTIONS.map((style, i) => (
             <div
               key={style}
-              className={`flex items-center gap-2 rounded-md px-2 py-1.5 ${i === 0 ? "bg-violet-500/10 dark:bg-violet-400/15" : ""}`}
+              className={`flex items-center gap-2 rounded-md px-2 py-1.5 ${i === 0 ? "bg-brand/10" : ""}`}
             >
               <div
                 className={`h-1.5 w-1.5 rounded-full ${
                   i === 0
-                    ? "bg-violet-600 dark:bg-violet-400"
+                    ? "bg-brand"
                     : "bg-border"
                 }`}
               />
               <span
                 className={`font-mono text-[0.5625rem] ${
                   i === 0
-                    ? "font-semibold text-violet-700 dark:text-violet-400"
+                    ? "font-semibold text-brand-text"
                     : "text-muted-foreground"
                 }`}
               >

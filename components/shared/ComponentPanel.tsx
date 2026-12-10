@@ -2,9 +2,10 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import dynamic from "next/dynamic";
 import { cn } from "@/lib/utils";
 import type { DesignMeta } from "@/lib/registry";
+import { DesignPreview } from "@/components/shared/getPreview";
+import { useWorldStyleConfig } from "@/components/shared/useWorldStyleConfig";
 
 type Props = { slug: string; meta: DesignMeta };
 
@@ -12,13 +13,7 @@ export function ComponentPanel({ slug, meta }: Props) {
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const [copied, setCopied] = useState(false);
 
-  const Preview = dynamic(
-    () =>
-      import(`@/designs/${meta.category}/${slug}/Component`)
-        .then((m) => m.default ?? (() => null))
-        .catch(() => () => null),
-    { ssr: false, loading: () => <div className="h-16 w-32 animate-pulse rounded bg-muted/50" /> }
-  );
+  const styleConfig = useWorldStyleConfig(meta.category, slug);
 
   async function copyCode() {
     try {
@@ -33,7 +28,7 @@ export function ComponentPanel({ slug, meta }: Props) {
   }
 
   return (
-    <div className="overflow-hidden rounded-xl border border-border/60 bg-card">
+    <div className="overflow-hidden rounded-xl border border-border/60 bg-card shadow-card">
       {/* Panel header */}
       <div className="flex items-center justify-between border-b border-border/60 bg-muted/20 px-4 py-2.5">
         <div className="flex items-center gap-3">
@@ -56,7 +51,7 @@ export function ComponentPanel({ slug, meta }: Props) {
           <div className="h-3.5 w-px bg-border/60" />
           <span className="text-[0.8125rem] font-medium">{meta.name}</span>
           {meta.new && (
-            <span className="rounded-full bg-emerald-500/10 px-1.5 py-0.5 text-[0.625rem] font-medium text-emerald-500">
+            <span className="rounded-full bg-brand/10 px-1.5 py-0.5 text-[0.625rem] font-medium text-brand-text">
               New
             </span>
           )}
@@ -86,7 +81,7 @@ export function ComponentPanel({ slug, meta }: Props) {
 
       {/* Panel body */}
       {tab === "preview" ? (
-        <div className="relative flex min-h-[180px] items-center justify-center overflow-hidden bg-muted/40 px-8 py-10">
+        <div className="relative flex min-h-[180px] items-center justify-center overflow-hidden bg-[var(--preview-bg)] px-8 py-10">
           <div
             className="pointer-events-none absolute inset-0"
             style={{
@@ -99,7 +94,7 @@ export function ComponentPanel({ slug, meta }: Props) {
             style={{ background: "radial-gradient(ellipse 75% 75% at 50% 50%, transparent 30%, var(--preview-vignette) 100%)" }}
           />
           <div className="relative">
-            <Preview />
+            <DesignPreview category={meta.category} slug={slug} loadingClass="h-16 w-32" {...(styleConfig ? { styleConfig } : {})} />
           </div>
         </div>
       ) : (
